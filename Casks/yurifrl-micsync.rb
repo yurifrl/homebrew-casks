@@ -1,6 +1,6 @@
 cask "yurifrl-micsync" do
-  version "1.0.5"
-  sha256 "9dfce782a2653d80ee45f21946509cc364e2851fac063c4b11a238a6a841ec0c"
+  version "1.0.6"
+  sha256 "42c4b2102af1e5836a6b5ae040c25cb7ea78a69bba9d1136c707cd35727f450e"
 
   url "https://github.com/yurifrl/MicSync/releases/download/v#{version}/MicSync-#{version}.dmg"
   name "MicSync"
